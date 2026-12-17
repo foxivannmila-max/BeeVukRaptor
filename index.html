@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeeVukRatpor | Minecraft Bedrock</title>
+<style>
+:root{--bg:#0b1020;--panel:#151e33;--panel2:#1d2942;--text:#f4f7ff;--muted:#aab7d0;--accent:#65e6a5;--blue:#77a9ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#1b3150 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.5 system-ui,Arial,sans-serif}
+header{padding:22px max(5vw,20px);display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;border-bottom:1px solid #293650;background:#0b1020dd;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.logo{font-weight:900;font-size:1.35rem;letter-spacing:.04em}.logo span{color:var(--accent)}
+nav{display:flex;gap:18px;flex-wrap:wrap}a{color:var(--muted);text-decoration:none}a:hover{color:var(--accent)}
+main{max-width:1100px;margin:auto;padding:34px 20px 70px}.hero{padding:48px 34px;border:1px solid #344565;border-radius:24px;background:linear-gradient(120deg,#172844,#17203a 60%,#123b39);overflow:hidden}
+.eyebrow{color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem}
+h1{font-size:clamp(2.2rem,6vw,4.4rem);line-height:1.02;margin:12px 0}h2{font-size:1.8rem;margin:0 0 8px}p{color:var(--muted)}.hero p{max-width:650px;font-size:1.08rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{border:0;border-radius:12px;padding:12px 17px;font-weight:800;cursor:pointer;background:var(--accent);color:#082016}.btn.secondary{background:#293956;color:var(--text);border:1px solid #405477}
+section{margin-top:42px;scroll-margin-top:100px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:18px}.card{background:var(--panel);border:1px solid #2a3956;border-radius:18px;padding:20px}.card h3{margin:4px 0 8px}.tag{display:inline-block;background:#203d39;color:var(--accent);border-radius:99px;padding:4px 9px;font-size:.75rem;font-weight:800}
+.serverline{display:flex;justify-content:space-between;gap:12px;align-items:center;background:#0d1527;border:1px solid #2b3a56;border-radius:12px;padding:12px;margin:12px 0;flex-wrap:wrap}.serverline code{color:#d7e5ff;overflow-wrap:anywhere}
+label{display:block;font-weight:700;margin:12px 0 6px}input,select{width:100%;padding:11px 12px;border-radius:10px;border:1px solid #405477;background:#0c1425;color:var(--text)}
+.preview{width:100%;max-width:280px;aspect-ratio:1;border:1px dashed #617494;border-radius:14px;display:grid;place-items:center;background-color:#202b42;background-image:linear-gradient(45deg,#293650 25%,transparent 25%),linear-gradient(-45deg,#293650 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#293650 75%),linear-gradient(-45deg,transparent 75%,#293650 75%);background-size:20px 20px;background-position:0 0,0 10px,10px -10px,-10px 0;overflow:hidden}
+.preview img{max-width:100%;max-height:100%;image-rendering:pixelated}.small{font-size:.88rem;color:var(--muted)}.notice{border-left:3px solid var(--blue);padding:10px 14px;background:#17233a;border-radius:8px;color:#c7d5ed}
+footer{text-align:center;border-top:1px solid #293650;padding:24px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">BEEVUK<span>RATPOR</span></div>
+  <nav><a href="#serveur">Serveur</a><a href="#mods">Mods Bedrock</a><a href="#packs">Texture packs</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <div class="eyebrow">Communauté Minecraft Bedrock</div>
+    <h1>Bienvenue sur<br>BeeVukRatpor</h1>
+    <p>Retrouve les informations du serveur Nexoria Play, découvre des add-ons Bedrock et prépare ton propre pack de textures.</p>
+    <div class="actions"><a class="btn" href="#serveur">Voir le serveur</a><a class="btn secondary" href="#packs">Créer un texture pack</a></div>
+  </div>
+
+  <section id="serveur">
+    <div class="eyebrow">Multijoueur</div><h2>Serveur Nexoria Play</h2>
+    <p>Informations de connexion Minecraft Bedrock.</p>
+    <div class="card">
+      <span class="tag">Minecraft Bedrock</span>
+      <div class="serverline"><div><div class="small">Adresse du serveur</div><code id="ip">nexoria-play.aternos.me</code></div><button class="btn" onclick="copyText('nexoria-play.aternos.me')">Copier l'IP</button></div>
+      <div class="serverline"><div><div class="small">Port</div><code id="port">19132</code></div><button class="btn secondary" onclick="copyText('19132')">Copier le port</button></div>
+      <p class="small">Pseudo du propriétaire : <strong>BeeVukRaptor</strong></p>
+      <p class="notice">Le serveur Aternos doit être démarré pour que les joueurs puissent le rejoindre. L'état en ligne n'est pas vérifié par cette page.</p>
+    </div>
+  </section>
+
+  <section id="mods">
+    <div class="eyebrow">Contenu Bedrock</div><h2>Mods & add-ons</h2>
+    <p>Quelques ressources fiables pour chercher des contenus compatibles Bedrock. Vérifie toujours la version indiquée sur la page du téléchargement.</p>
+    <div class="grid">
+      <article class="card"><span class="tag">Add-ons</span><h3>MCPEDL</h3><p>Une grande bibliothèque de maps, add-ons et packs Bedrock.</p><a href="https://mcpedl.com/" target="_blank" rel="noopener">Visiter MCPEDL ↗</a></article>
+      <article class="card"><span class="tag">Packs</span><h3>CurseForge Bedrock</h3><p>Découvre des maps, packs de ressources et add-ons.</p><a href="https://www.curseforge.com/minecraft-bedrock" target="_blank" rel="noopener">Visiter CurseForge ↗</a></article>
+      <article class="card"><span class="tag">Créations</span><h3>Planet Minecraft</h3><p>Parcours des créations de la communauté Minecraft.</p><a href="https://www.planetminecraft.com/" target="_blank" rel="noopener">Visiter Planet Minecraft ↗</a></article>
+    </div>
+  </section>
+
+  <section id="packs">
+    <div class="eyebrow">Atelier de création</div><h2>Créateur de texture pack</h2>
+    <p>Choisis une image PNG pour créer un petit pack Bedrock avec une texture personnalisée pour le bloc de terre. L'image est redimensionnée en 16 × 16 pixels.</p>
+    <div class="grid">
+      <div class="card">
+        <label for="packname">Nom du pack</label><input id="packname" value="Mon pack BeeVuk">
+        <label for="description">Description</label><input id="description" value="Créé avec BeeVukRatpor">
+        <label for="texture">Image PNG à utiliser</label><input id="texture" type="file" accept="image/png">
+        <p class="small">Conseil : utilise une image carrée. Évite les images dont tu ne possèdes pas les droits.</p>
+        <button class="btn" id="export" disabled>Exporter en .mcpack</button>
+        <p class="small" id="status">Choisis d'abord une image PNG.</p>
+      </div>
+      <div class="card">
+        <h3>Aperçu de la texture</h3><div class="preview" id="preview"><span class="small">Aucune image sélectionnée</span></div>
+        <p class="small">Cette version crée un pack simple qui remplace la texture du bloc de terre. Tu pourras ensuite l'importer dans Minecraft Bedrock.</p>
+      </div>
+    </div>
+    <p class="notice">L'export utilise JSZip depuis un CDN : une connexion Internet est nécessaire au moment de créer le fichier. Le pack généré est un modèle de départ, à tester avec ta version de Minecraft.</p>
+  </section>
+</main>
+<footer>BeeVukRatpor · Site communautaire non officiel · Minecraft est une marque de Mojang.</footer>
+<script>
+function copyText(value){navigator.clipboard.writeText(value).then(()=>alert("Copié : "+value)).catch(()=>alert("Copie non disponible sur ce navigateur."));}
+const fileInput=document.getElementById('texture'), preview=document.getElementById('preview'), exportBtn=document.getElementById('export'), statusEl=document.getElementById('status');
+let imageData=null;
+fileInput.addEventListener('change',()=>{
+ const file=fileInput.files[0]; if(!file)return;
+ if(file.type!=='image/png'){statusEl.textContent='Choisis un fichier PNG.';exportBtn.disabled=true;return;}
+ const reader=new FileReader();
+ reader.onload=()=>{imageData=reader.result;preview.innerHTML='';const img=document.createElement('img');img.src=imageData;preview.appendChild(img);exportBtn.disabled=false;statusEl.textContent='Image prête. Tu peux exporter ton pack.';};
+ reader.readAsDataURL(file);
+});
+function uuid(){return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=Math.random()*16|0;return(c==='x'?r:(r&3|8)).toString(16);});}
+exportBtn.addEventListener('click',async()=>{
+ if(!imageData)return;
+ statusEl.textContent='Préparation du fichier…';exportBtn.disabled=true;
+ try{
+  if(!window.JSZip){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js';s.onload=resolve;s.onerror=reject;document.head.appendChild(s);});}
+  const zip=new JSZip(), id=uuid(), moduleId=uuid();
+  const canvas=document.createElement('canvas');canvas.width=16;canvas.height=16;
+  const ctx=canvas.getContext('2d');const img=new Image();
+  await new Promise((res,rej)=>{img.onload=res;img.onerror=rej;img.src=imageData;});
+  ctx.imageSmoothingEnabled=false;ctx.drawImage(img,0,0,16,16);
+  const blob=await new Promise(res=>canvas.toBlob(res,'image/png'));
+  const name=document.getElementById('packname').value.trim()||'Mon pack';
+  const desc=document.getElementById('description').value.trim()||'Pack Bedrock';
+  zip.file('manifest.json',JSON.stringify({format_version:2,header:{name,description:desc,uuid:id,version:[1,0,0],min_engine_version:[1,20,0]},modules:[{type:'resources',uuid:moduleId,version:[1,0,0]}]},null,2));
+  zip.file('textures/blocks/dirt.png',blob);
+  zip.file('textures/terrain_texture.json',JSON.stringify({resource_pack_name:'vanilla',texture_name:'atlas.terrain',padding:8,num_mip_levels:4,texture_data:{dirt:{textures:'textures/blocks/dirt'}}},null,2));
+  const out=await zip.generateAsync({type:'blob'}), url=URL.createObjectURL(out), a=document.createElement('a');
+  a.href=url;a.download='BeeVuk-Texture-Pack.mcpack';a.click();URL.revokeObjectURL(url);
+  statusEl.textContent='Export terminé. Ouvre le fichier .mcpack pour l’importer dans Minecraft.';
+ }catch(e){statusEl.textContent='Échec de l’export. Vérifie ta connexion Internet puis réessaie.';}
+ exportBtn.disabled=false;
+});
+</script>
+</body></html>
